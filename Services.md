@@ -1,6 +1,6 @@
 The Blue Alliance makes use of several service classes. Services are objects that encapsulate some amount of work and tend to be long-lived in memory. Services will generally respond to some external action and execute accordingly when necessary.
 
-## Retry Service
+## Retry Service - `RetryService.swift`
 
 `RetryService` is a serviced used (exclusively) by other service classes to manage scheduling logic to be performed periodically. `RetryService` manages both the lifecycle and threading considerations for a [`Timer`](https://developer.apple.com/documentation/foundation/timer) object. Only objects that conform to `Retryable` are able to be managed by a `RetryService`. `RetryService` should only be used within other services.
 
