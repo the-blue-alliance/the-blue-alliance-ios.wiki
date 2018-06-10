@@ -1,5 +1,3 @@
-# Services
-
 The Blue Alliance makes use of several service classes. Services are objects that encapsulate some amount of work and tend to be long-lived in memory. Services will generally respond to some external action and execute accordingly when necessary.
 
 ## Retry Service
