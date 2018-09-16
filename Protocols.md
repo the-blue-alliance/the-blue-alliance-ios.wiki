@@ -1,9 +1,2 @@
 # Protocols
 When possible, objects are made up of composable functionality via [protocols](https://docs.swift.org/swift-book/LanguageGuide/Protocols.html). In The Blue Alliance, there are a handful of protocols used by data models and view controllers to to create extendable base classes, or easily adoptable functionality between objects/views.
-
-## MyTBA Protocols
-### Subscribable Data Models - `MyTBASubscribable.swfit`
-`MyTBASubscribable` is a protocol used by Core Data models to allow particular properties of an object to be subscribed to via MyTBA. A data model must specify an array of `NotificationType`s that can be subscribed to via MyTBA, a `MyTBAModelType`, and a key. This is used in conjunction with the `Subscribable` protocol to expose UI on a data model to subscribe. If a new model is being made subscribable, it must also have a corresponding added `MyTBAModelType`.
-
-### Subscribable View Controller - `Subscribable.swift`
-`Subscribable` is a protocol used by view controllers to expose functionality to allow subscribing to a model’s notifications, as defined by the model’s conformance to `MyTBASubscribable`. After setting up a `favoriteBarButtonItem`  and specifying a `subscribableModel` (an instance of a model conforming to `MyTBASubscribable`) in the conforming view controller, the view controller is responsible for calling `presentMyTBAPreferences` at the appropriate time to present the MyTBA preferences controller for the object. This should be when a user taps the `favoriteBarButtonItem`. Eventually, if Swift adds support for adding property hooks (`didSet`) in extensions, `Subscribable` should manage setting up a view controller’s navigation buttons, as well as setting up a tap action on `favoriteBarButtonItem`.
