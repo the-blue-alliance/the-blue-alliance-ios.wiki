@@ -1,6 +1,3 @@
-Setup
-===
-
 Install Build Tool Dependencies
 ---
 The Blue Alliance for iOS has a few build tool dependencies. Here's how to install those, if you need them. The commands below suggest [Homebrew](https://brew.sh/) to install the dependencies. If you're on Windows or Linux, follow the links to find platform-specific setup instructions.
