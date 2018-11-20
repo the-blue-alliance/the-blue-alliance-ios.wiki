@@ -21,3 +21,18 @@ This step assumes you've completed all of the steps from the [Setup guide](https
 5. Overwrite the existing `GoogleService-Info.plist` is in the `the-blue-alliance-ios/the-blue-alliance-ios` folder with your newly downloaded `GoogleService-Info.plist`
 
 ![](https://i.imgur.com/VIg35af.png)
+
+Setup Realtime Database
+---
+The Blue Alliance uses Firebase’s [Realtime Database](https://firebase.google.com/docs/database/) feature to sync information about FMS data availability and “down” events in realtime to clients. You may want to simulate this in your app for testing.
+
+1. Navigate to your Firebase project
+2. Click `Database`, under `Develop` in the left hand toolbar
+3. Create a Realtime Database - NOT a Cloud Firestore
+4. For simplicity, when prompted to set security rules for your Realtime Database, select `Start in test mode`
+5. Click `Enable`
+6. Under the hierarchy in your database, click the `+` button to add key/values
+
+Here’s an example of a configuration a Realtime Database where the FMS data feed is up, and one event (2018mike2) is offline.
+
+![](https://i.imgur.com/av4j0JM.png)
