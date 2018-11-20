@@ -35,4 +35,4 @@ This step assumes you've completed all of the steps from the [Setup guide](https
 4. Change `Bundle Identifier` to the bundle identifier you set during the [Setup Firebase](#setup-firebase) step
 5. Overwrite the existing `GoogleService-Info.plist` is in the `the-blue-alliance-ios/the-blue-alliance-ios` folder with your newly downloaded `GoogleService-Info.plist`
 
-![](https://i.imgur.com/VIg35af.png)
+![](https://i.imgur.com/FGi5jNA.png)
