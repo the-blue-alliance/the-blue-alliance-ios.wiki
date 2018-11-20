@@ -1,10 +1,10 @@
 Welcome to The Blue Alliance for iOS wiki! Here are some helpful pages -
 
 ## [Setup Guide](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Setup)
-A step-by-step guide to build and run The Blue Alliance for iOS on your own machine.
+A step-by-step guide to build and run The Blue Alliance for iOS on your own machine. For new contributors, this should be your first stop.
 
 ## Firebase Setup
-How to build The Blue Alliance for iOS against a personal Firebase instance.
+How to build The Blue Alliance for iOS against a personal Firebase instance. This can be useful if you're looking to test The Blue Alliance for iOS against custom data from Remote Config or Realtime Database.
 
 ## Runbook
 Common tasks for managing The Blue Alliance for iOS. This is mostly documentation for admins.
