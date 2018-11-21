@@ -15,5 +15,5 @@ $ cd the-blue-alliance-ios
 $ bundle exec fastlane match
 ```
 
-## Generate Push Certificates
+## Generate Push Certificate
 (coming soon)
