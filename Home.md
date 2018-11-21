@@ -1,11 +1,15 @@
 Welcome to The Blue Alliance for iOS wiki! Here are some helpful pages -
 
-# Developing
+# Setup
 ## [Setup Guide](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Setup)
 A step-by-step guide to build and run The Blue Alliance for iOS on your own machine. For new contributors, this should be your first stop.
 
 ## [Firebase Setup](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Firebase-Setup)
 How to build The Blue Alliance for iOS against a personal Firebase instance. This can be useful if you're looking to test against custom data from Remote Config or Realtime Database (ex: down events).
+
+# Developing
+## [React Native](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/React-Native)
+Instructions for testing changes made to the React Native views. Includes instructions for updating the React Native subtree from the [`the-blue-alliance-react` repo](https://github.com/the-blue-alliance/the-blue-alliance-react).
 
 # Release Ops
 ## [Build and Release](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Build-and-Release)
