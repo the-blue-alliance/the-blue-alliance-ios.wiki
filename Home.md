@@ -11,7 +11,7 @@ How to build The Blue Alliance for iOS against a personal Firebase instance. Thi
 ## [Build and Release](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Build-and-Release)
 Documentation for how to create a new version of The Blue Alliance for iOS and ship it to TestFlight or the App Store.
 
-## Runbook
+## [Runbook](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Runbook)
 Common tasks for managing The Blue Alliance for iOS. This is mostly documentation for admins.
 
 # App Architecture
