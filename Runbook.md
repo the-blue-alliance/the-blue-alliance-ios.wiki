@@ -27,3 +27,6 @@ New push certs will not be generated if the existing push certs are still valid 
 After generating a new push cert, upload the generated `.p12` file to Firebase.
 
 ![](https://i.imgur.com/Am6MAZk.png)
+
+## Update React Native Code
+See the [Update React Native Code section of the React Native page](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/React-Native#updating-react-native-code)
