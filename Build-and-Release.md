@@ -21,11 +21,12 @@ $ git push master
 
 ### Manually
 Only users with access to iTunes Connect and the certificate repo can ship beta builds manually. Make sure you've installed all necessary dependencies and setup your `Secrets.plist`, as outlined in the [Setup Guide](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Setup).
-
 ```
 $ bundle exec fastlane match
 $ bundle exec fastlane beta
 ```
+
+This also assumes you have the code signing setup in Xcode properly. Set that up between the `match` and `beta` commands.
 
 ## Ship App Store Build
 (Soon tm)
