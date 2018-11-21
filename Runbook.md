@@ -16,4 +16,14 @@ $ bundle exec fastlane match
 ```
 
 ## Generate Push Certificate
-(coming soon)
+Push certificates are only valid for just over a year at a time and must be re-generated. Note: You must have access to the Apple Developer account in order to generate new certs.
+
+```
+$ bundle exec fastlane pem --p12_password {some_new_password}
+```
+
+New push certs will not be generated if the existing push certs are still valid for the next 30+ days. You can override this functionality by passing pem a `--force` flag.
+
+After generating a new push cert, upload the generated `.p12` file to Firebase.
+
+![](https://i.imgur.com/Am6MAZk.png)
