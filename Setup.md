@@ -45,8 +45,6 @@ If linked properly, the `Secrets.plist` file in the Xcode project navigation sho
 
 Building in Xcode
 ---
-Before building in Xcode, make sure you've setup a Firebase project, as described in the [Setup Firebase](#setup-firebase) section
-
 1. Be sure you have all required build tools, as described in the [Install Build Tool Dependencies](#install-build-tool-dependencies) section
 2. Install project dependencies, as described in the [Install Project Dependencies](#install-project-dependencies) section
 3. Setup your `Secrets.plist` file, as described in the [Setup Secrets](#setup-secrets) section
