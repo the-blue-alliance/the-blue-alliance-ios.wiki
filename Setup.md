@@ -56,7 +56,7 @@ The Blue Alliance for iOS stores secrets locally in a `Secrets.plist` file, whic
 $ cp mock-Secrets.plist the-blue-alliance-ios/Secrets.plist
 ```
 
-If linked properly, the `Secrets.plist` file in the Xcode project navigation should go from being red to being black. Click `Secrets.plist` to edit it, and fill out the secret values. `tba_api_key` should be the TBA API key you generated in the [Setup TBA API](#setup-tba-api) step.
+If linked properly, the `Secrets.plist` file in the Xcode project navigation should go from being red to being black. Edit `Secrets.plist` (either in Xcode or in a text editor) and fill out the secret values. `tba_api_key` should be the TBA API key you generated in the [Setup TBA API](#setup-tba-api) step.
 
 Building in Xcode
 ---
