@@ -1,7 +1,16 @@
-Install Build Tool Dependencies
----
-The Blue Alliance for iOS has a few build tool dependencies. Here's how to install those, if you need them. The commands below suggest [Homebrew](https://brew.sh/) to install the dependencies. If you're on Windows or Linux, follow the links to find platform-specific setup instructions.
+To develop for The Blue Alliance for iOS, you will need a machine running macOS.
 
+## Install Build Tool Dependencies
+The commands below suggest [Homebrew](https://brew.sh/) to install the dependencies.
+
+### Automatically
+All build tool dependencies can be installed automatically - this includes Xcode, from the Mac App Store.
+
+```
+$ brew bundle
+```
+
+### Manually
 1. Install [Xcode](https://developer.apple.com/xcode/)
 	* The Blue Alliance for iOS is written in Swift 4.2, which comes with Xcode 10+
 2. Install [Ruby](https://www.ruby-lang.org/en/) (if it's not already installed on your system) and [Bundler](https://bundler.io/)
@@ -10,13 +19,19 @@ The Blue Alliance for iOS has a few build tool dependencies. Here's how to insta
 3. Install [Node/npm](https://nodejs.org/en/)
 	* `brew install node`
 
-
-Install Project Dependencies
----
+## Install Project Dependencies
 These should be done after you've cloned the project and navigated to the project directory
 
+### Automatically
+
+```
+$ bundle install
+$ bundle exec fastlane install_deps
+```
+
+### Manually
 1. Install [React Native](https://facebook.github.io/react-native) dependencies
-	* `cd subtrees/the-blue-alliance-react && npm install && cd ../..`
+	* `npm install --prefix subtrees/the-blue-alliance-react`
 2. Install Ruby dependencies
 	* `bundle install`
 3. Install [Cocoapods](http://guides.cocoapods.org/using/getting-started.html#getting-started) dependencies
