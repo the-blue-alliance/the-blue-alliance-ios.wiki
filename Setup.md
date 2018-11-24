@@ -65,3 +65,12 @@ Building in Xcode
 3. Setup your `Secrets.plist` file, as described in the [Setup Secrets](#setup-secrets) section
 4. Open the workspace file (`the-blue-alliance-ios.xcworkspace`)
 5. Build and run The Blue Alliance for iOS!
+
+Updating Your Environment
+---
+If you have a local copy of the repo but haven't work on it in a while, updating to the latest codebase is fairly straightforward
+
+```
+$ git pull
+$ bundle exec fastlane install_deps
+```
