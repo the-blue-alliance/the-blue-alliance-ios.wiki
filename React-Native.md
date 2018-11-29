@@ -24,7 +24,7 @@ You can build local changes with debug mode off and install in the Simulator or 
 6. Click `Close` to close the Edit Scheme panel
 7. Build and run the app on a simulator or device
 
-It's recommended after building/running once using the Release configuration you change the build configuration back to Debug. This will keep your builds fast by not building for release when developing. The bundle installed during the Release configuration build (if not overwritten by a downloaded bundle) will exists on the device it was built on, even when using the Debug configuration for subsequent builds.
+It's recommended after you're done testing in the Release configuration you change the build configuration back to Debug. This will keep your builds fast by not building for release when developing.
 
 ### Testing an Uploaded Bundle
 If you're [using a personal Firebase instance](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Firebase-Setup) and want to test downloading a custom bundle, setup [setup Cloud Storage](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Firebase-Setup#setup-cloud-storage) and upload a [compressed/compiled bundle](https://github.com/the-blue-alliance/the-blue-alliance-react#building). Make sure you're [using your personal `GoogleService-Info.plist` file](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Firebase-Setup#configure-project).
