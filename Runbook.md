@@ -71,5 +71,5 @@ Where to find dSYM files depends on how the build was shipped. If the build was 
 The details of this will be better kept up-to-date [by Firebase](https://firebase.google.com/docs/crashlytics/get-deobfuscated-reports), but for now, here's what you run in the project's root
 
 ```
-$ "Pods/Fabric/upload-symbols" -gsp "the-blue-alliance-ios/GoogleService-Info.plist" -p ios {path_to_dsym.zip}
+$ Pods/Fabric/upload-symbols -gsp the-blue-alliance-ios/GoogleService-Info.plist -p ios {path_to_dsym.zip}
 ```
