@@ -1,6 +1,6 @@
 Search (both in the OS via Spotlight and in-app) is powered by combining [Core Spotlight](https://developer.apple.com/documentation/corespotlight), [`NSUserActivity`](https://developer.apple.com/documentation/foundation/nsuseractivity), and [Universal Links](https://developer.apple.com/ios/universal-links/). Core Spotlight and `NSUserActivity` power on-device search (both in-app and Spotlight), while Universal Links power Spotlight search for data that may not be on-device. This allows us to provide full search, available both online and offline. Details are outlined in [Apple’s App Search Programming Guide](https://developer.apple.com/library/archive/documentation/General/Conceptual/AppSearch/index.html).
 
-[image:7EFEB70E-F850-429F-8F27-8805013709CB-789-0000427BF908CF7B/Screen Shot 2018-12-28 at 10.08.40 AM.png]
+[](https://i.imgur.com/XCIVnCW.jpg)
 
 In-app search is powered by the same index as Spotlight search using Core Spotlight APIs. This provides a level of consistency in our search experience, but also decreases complexity for development (we only have to maintain one index).
 
