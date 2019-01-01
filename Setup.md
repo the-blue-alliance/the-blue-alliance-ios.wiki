@@ -14,8 +14,8 @@ $ brew bundle
 1. Install [Xcode](https://developer.apple.com/xcode/)
 	* The Blue Alliance for iOS is written in Swift 4.2, which comes with Xcode 10+
 2. Install the Xcode command line tools
-        * `xcode-select --install`
-        * Or, open Xcode, go to Preferences -> Locations -> Command Line Tools, and select your version of Xcode
+	* `xcode-select --install`
+	* Or, open Xcode, go to Preferences -> Locations -> Command Line Tools, and select your version of Xcode
 3. Install [Ruby](https://www.ruby-lang.org/en/) (if it's not already installed on your system) and [Bundler](https://bundler.io/)
 	* `brew install ruby`
 	* `gem install bundler`
