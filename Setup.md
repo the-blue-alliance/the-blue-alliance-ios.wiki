@@ -10,6 +10,12 @@ All build tool dependencies can be installed automatically - this includes Xcode
 $ brew bundle
 ```
 
+Afterwards, you will need to manually install the Xcode Command Line Tools
+
+```
+$ xcode-select --install
+```
+
 ### Manually
 1. Install [Xcode](https://developer.apple.com/xcode/)
 	* The Blue Alliance for iOS is written in Swift 4.2, which comes with Xcode 10+
