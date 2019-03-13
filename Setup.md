@@ -34,7 +34,7 @@ These should be done after you've cloned the project and navigated to the projec
 ### Automatically
 
 ```
-$ bundle install
+$ bundle install --path vendor/bundle
 $ bundle exec fastlane install_deps
 ```
 
@@ -42,7 +42,7 @@ $ bundle exec fastlane install_deps
 1. Install [React Native](https://facebook.github.io/react-native) dependencies
 	* `npm install --prefix subtrees/the-blue-alliance-react`
 2. Install Ruby dependencies
-	* `bundle install`
+	* `install --path vendor/bundle`
 3. Install [Cocoapods](http://guides.cocoapods.org/using/getting-started.html#getting-started) dependencies
 	* `bundle exec pod install --repo-update`
 
