@@ -18,7 +18,7 @@ $ xcode-select --install
 
 ### Manually
 1. Install [Xcode](https://developer.apple.com/xcode/)
-	* The Blue Alliance for iOS is written in Swift 4.2, which comes with Xcode 10+
+	* The Blue Alliance for iOS is written in Swift 5, which comes with Xcode 10.2+
 2. Install the Xcode command line tools
 	* `xcode-select --install`
 	* Or, open Xcode, go to Preferences -> Locations -> Command Line Tools, and select your version of Xcode
