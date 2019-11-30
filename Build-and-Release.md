@@ -1,11 +1,7 @@
 ## Create New Version
-Before shipping a new build, make sure we're on a new version. If you're unsure if the current version of the app is a "new" version, you can check using fastlane
+Version numbers in App Store Connect must be unique. Before shipping a new build, make sure we're on a new version. CI will [create a new patch version](https://github.com/the-blue-alliance/the-blue-alliance-ios/blob/c7b4f59880901564f265484028c9a2639f0256a7/fastlane/Fastfile#L103) after shipping a build to the App Store. However, this step may have timed out on CI and the version number was not updated properly, or you may want to use a different version number for new builds. 
 
-```
-$ bundle exec fastlane ensure_version_bump
-```
-
-If you need to create a new version, this can also be done via fastlane. Decide what type of version the new version should be.
+First, decide what type of version the new version should be
 
 |version_type|version before|version after|
 |---|---|---|
@@ -20,12 +16,37 @@ Once you've decided the type of version, we can create a new version via fastlan
 $ bundle exec fastlane new_version version_type:{version_type}
 ```
 
-fastlane will automatically create a new commit for the version bump. When creating a new major, minor, or patch version, fastlane will also generate a corresponding release notes file (at `release_notes/{version_number}`. These are the notes that will be used when submitting to the App Store.
+fastlane will automatically create a new commit for the version bump.
+
+When shipping beta or App Store builds using CI, CI will manage bumping build numbers accordingly. Beta build build numbers will be incremental, starting with 1. App Store build numbers will always be 99.
+
+## Update Release Notes
+
+Before shipping a build, make sure to update the [release notes](https://github.com/the-blue-alliance/the-blue-alliance-ios/blob/master/fastlane/metadata/en-US/release_notes.txt) at `fastlane/metadata/en-US/release_notes.txt`. These notes should describe what has changed between the previous version and the new version.
+
+## Updating Metadata
+
+All [metadata](https://github.com/the-blue-alliance/the-blue-alliance-ios/tree/master/fastlane/metadata) (app name, categories, release notes, etc.) is stored in the `fastlane/metadata` folder. App-wide metadata is in the root of the folder, while locale-specific metadata is in sub-folders (ex: `en-US`). To update app metadata, change the corresponding file in `fastlane/metadata` and [submit a new version](#ship-app-store-build) to the App Store. CI will manage setting the updated metadata in the new release version. Metadata can only be updated by releasing a new version of the app.
+
+If you've updated metadata in App Store Connect, you can download it to the repo via Fastlane
+
+```
+$ bundle exec fastlane deliver download_metadata
+```
+
+NOTE: Some metadata is not included in the repo, such as emails and addresses. Please make sure to review any downloaded information before pushing to GitHub to make sure you're not doxing anyone.
+
+## Updating Screenshots
+
+[Screenshots](https://github.com/the-blue-alliance/the-blue-alliance-ios/tree/master/fastlane/screenshots) are stored in the `fastlane/screenshots` folder. Screenshots are locale-specific, and updated screenshots must be placed in the corresponding locale sub-folder (ex: `en-US`). Screenshots must be named properly for Fastlane to upload them, but there's zero documentation on the naming specifics. For additional information on App Store screenshots, refer to the [App Store Connect Help page on screenshots](https://help.apple.com/app-store-connect/#/dev910472ff2).
+
+If you've uploaded screenshots in App Store Connect, you can download them in to the repo via Fastlane
+
+```
+$ bundle exec fastlane deliver download_screenshots
+```
 
 ## Ship Beta Build
-There's two ways to ship a new beta build - via CI or manually. Shipping a beta build via CI has the advantages that anyone can kickoff a new beta build (they don't necessarily need access to the certificates repo or production secrets), but someone with access to iTunes Connect must login and handle TestFlight details. Shipping a beta build manually requires the user to have access to the certificates repo, iTunes Connect, and productions secrets, as well as setting up code signing for the project, but will automatically manage setting up the beta build changelog in TestFlight, as well as distributing the beta build to testers.
-
-### Via CI
 Shipping a beta build is self-serve and can be done by anyone. Add the `[beta]` tag to the beginning of a commit and push to master, or create a pull request.
 
 ```
@@ -33,31 +54,22 @@ $ git commit -m "[beta] Beta v2.3.1"
 $ git push master
 ```
 
-A GitHub release will be created for the beta build with release notes, the built `.ipa` file, and compressed bundle of `.dSYM` files. After a beta build has been pushed to iTunes Connect and has finished processing, someone will have to login and setup the "What to Test" information, as well as distribute the build to beta testers. Steps on how to do this aren't documented here. Here's the [TestFlight documentation](https://developer.apple.com/testflight/), where that information probably also isn't. Godspeed.
-
-Generating release notes for a beta build can be done via fastlane.
-
-```
-$ bundle exec fastlane commit_changelog_short
-```
-
-### Manually
-Only users with access to iTunes Connect and the certificate repo can ship beta builds manually. Make sure you've installed all necessary dependencies and setup your `Secrets.plist`, as outlined in the [Setup Guide](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Setup). As a sanity check, running the tests and confirming everything passes before shipping a beta build is recommended.
-
-```
-$ bundle exec fastlane test
-$ bundle exec fastlane beta
-```
-
-Running the `beta` lane locally will wait for iTunes Connect to finish processing the build, set the "What to Test" notes, and distribute the new build to beta testers automatically. A tag will be created at the beta commit, however, a GitHub release must be created manually. Be sure to upload the built `.ipa` and `.dSYM.zip` files.
+Make sure to [bump the version number](#create-new-version) before shipping a new beta build. CI will automatically bump the build number, set release notes from commit messages, and distribute the new beta build to the "Beta" group in TestFlight.
 
 ## Ship App Store Build
-(Soon tm)
+Shipping an App Store release is self-serve and can be done by anyone. Add the `[app_store]` tag to the beginning of a commit and push to master, or create a pull request.
+
+```
+$ git commit -m "[app_store] v2.3.1"
+$ git push master
+```
+
+Make sure to [bump the version number](#create-new-version) and [update release notes](#update-release-notes) before shipping a new release. CI will manage creating a new [GitHub release](https://github.com/the-blue-alliance/the-blue-alliance-ios/releases), uploading the build to App Store Connect, creating a new version and setting release notes/metadata in App Store Connect, submitting the new release for review, and bumping the version number to a new version.
 
 ## Configuring Code Signing via Xcode
-Using the fastlane `beta` lane should manage configuring code signing for our project. However, in the case that something fails, we can configure code signing for our project in Xcode.
+Is something on CI fails and a beta or release build has to be shipped manually, you'll need to configure code signing locally.
 
-Before starting, pull the latest code signing certificates
+Pull the latest code signing certificates
 
 ```
 $ bundle exec fastlane match
