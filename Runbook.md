@@ -61,15 +61,19 @@ Afterwards, make sure to push these changes to the `the-blue-alliance-react` rep
 
 ## Symbolicate Crash Logs
 
-Firebase's upload dSYM feature seems to be buggy, so this will walk through how to upload dSYM files manually.
+All dSYM files are automatically downloaded from App Store Connect and uploaded to Firebase daily [via CI](https://github.com/the-blue-alliance/the-blue-alliance-ios/blob/c7b4f59880901564f265484028c9a2639f0256a7/.travis.yml#L36). However, if something goes wrong, symbol files can be uploaded to Firebase manually.
 
 ### Find dSYM Bundle
 
-Where to find dSYM files depends on how the build was shipped. If the build was shipped via ci, the dSYM files should be attached to a [GitHub Release](https://github.com/the-blue-alliance/the-blue-alliance-ios/releases). If the build was shipped manually on your local machine, you can find the dSYM files [via your Archives in Xcode](https://docs.fabric.io/apple/crashlytics/missing-dsyms.html#xcarchives). Finally, if you don't know where the build came from, you can find some of the dSYM symbols [via App Store Connect](https://docs.fabric.io/apple/crashlytics/missing-dsyms.html#downloading-bitcode-dsyms).
+Download the dSYM symbols [via App Store Connect](https://docs.fabric.io/apple/crashlytics/missing-dsyms.html#downloading-bitcode-dsyms) by going to `Apps` -> `The Blue Alliance` -> `Activity` -> `Select the version/build number` -> `Click Download dSYM`.
 
 ### Upload dSYM Bundle
 
-The details of this will be better kept up-to-date [by Firebase](https://firebase.google.com/docs/crashlytics/get-deobfuscated-reports), but for now, here's what you run in the project's root
+You can upload dSYM files by going to the Firebase project, clicking the `Crashlytics` tab in the sidebar, selecting `The Blue Alliance for iOS` project, clicking the `dSYMs` tab, and uploading dSYM zip files.
+
+![](zachorr.com/tba/firebase-dsym.png)
+
+The web interface can be buggy sometimes and fail. Uploading via the command line is a more reliable way of uploading dSYM files. The details of this will be better kept up-to-date [by Firebase](https://firebase.google.com/docs/crashlytics/get-deobfuscated-reports), but for now, here's what you run in the project's root
 
 ```
 $ Pods/Fabric/upload-symbols -gsp the-blue-alliance-ios/GoogleService-Info.plist -p ios {path_to_dsym.zip}
