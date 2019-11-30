@@ -18,5 +18,11 @@ Documentation for how to create a new version of The Blue Alliance for iOS and s
 ## [Runbook](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Runbook)
 Common tasks for managing The Blue Alliance for iOS. This is mostly documentation for admins.
 
+# Prep for New Season
+
+Some helpful pages about preparing the app for a new season
+
+## [Adding an App Icon](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Adding-an-App-Icon)
+
 # App Architecture
 (coming soon)
