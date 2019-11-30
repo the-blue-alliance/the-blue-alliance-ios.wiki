@@ -1,5 +1,5 @@
 ## Create New Version
-Version numbers in App Store Connect must be unique. Before shipping a new build, make sure we're on a new version. CI will [create a new patch version](https://github.com/the-blue-alliance/the-blue-alliance-ios/blob/c7b4f59880901564f265484028c9a2639f0256a7/fastlane/Fastfile#L103) after shipping a build to the App Store. However, this step may have timed out on CI and the version number was not updated properly, or you may want to use a different version number for new builds. 
+Version numbers in App Store Connect must be unique. CI will [create a new patch version](https://github.com/the-blue-alliance/the-blue-alliance-ios/blob/c7b4f59880901564f265484028c9a2639f0256a7/fastlane/Fastfile#L103) after shipping a build to the App Store. However, this step may have timed out on CI and the version number was not updated properly, or you may want to use a different version number for new builds. If either of these is the case, make sure to bump version number manually before shipping a new release.
 
 First, decide what type of version the new version should be
 
