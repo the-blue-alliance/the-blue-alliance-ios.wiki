@@ -71,7 +71,7 @@ Download the dSYM symbols [via App Store Connect](https://docs.fabric.io/apple/c
 
 You can upload dSYM files by going to the Firebase project, clicking the `Crashlytics` tab in the sidebar, selecting `The Blue Alliance for iOS` project, clicking the `dSYMs` tab, and uploading dSYM zip files.
 
-![](zachorr.com/tba/firebase-dsym.png)
+![](https://zachorr.com/tba/firebase-dsym.png)
 
 The web interface can be buggy sometimes and fail. Uploading via the command line is a more reliable way of uploading dSYM files. The details of this will be better kept up-to-date [by Firebase](https://firebase.google.com/docs/crashlytics/get-deobfuscated-reports), but for now, here's what you run in the project's root
 
