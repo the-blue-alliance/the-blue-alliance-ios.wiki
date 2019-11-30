@@ -1,10 +1,11 @@
 ## Generate Distribution Certificate
-Distribution certificates are only valid for a year at a time and must be re-generated. Note: You must have access to the Apple Developer account and the certificates repo in order to generate new certs.
+Distribution certificates are only valid for a year at a time and must be re-generated. You must delete the old, expired certificate before generating a new certificate. Note: You must have access to the Apple Developer account and the certificates repo in order to generate new certs.
 
 ```
 $ git clone git@github.com:ZachOrr/tba-ios-certificates.git
 $ cd tba-ios-certificates
 $ bundle install
+$ bundle exec fastlane match nuke distribution
 $ bundle exec fastlane match
 ```
 
