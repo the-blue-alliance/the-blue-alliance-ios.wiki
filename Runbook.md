@@ -9,7 +9,7 @@ $ bundle exec fastlane match nuke distribution
 $ bundle exec fastlane match
 ```
 
-Machines or users looking to pull new distribution certs can do so via match from TBA for iOS.
+Machines or users looking to pull new distribution certs can do so via match from TBA for iOS. This is only necessary if you're going to ship an update to the App Store from your local machine, which isn't advised. CI handles this for us automatically.
 
 ```
 $ cd the-blue-alliance-ios
