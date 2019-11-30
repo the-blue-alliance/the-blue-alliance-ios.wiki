@@ -8,7 +8,6 @@ First, decide what type of version the new version should be
 |major|v2.3.1|v**3.0.0**|
 |minor|v2.3.1|v2.**4.0**|
 |patch|v2.3.1|v2.3.**2**|
-|build|v2.3.1b302|v2.3.1b**303**|
 
 Once you've decided the type of version, we can create a new version via fastlane.
 
