@@ -23,6 +23,7 @@ Common tasks for managing The Blue Alliance for iOS. This is mostly documentatio
 Some helpful pages about preparing the app for a new season
 
 ## [Adding an App Icon](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Adding-an-App-Icon)
+A step-by-step guide on how to add a new alternate icon
 
 # App Architecture
 (coming soon)
