@@ -1,4 +1,4 @@
-Welcome to The Blue Alliance for iOS wiki! Here are some helpful pages -
+Welcome to The Blue Alliance for iOS Wiki! Here are some helpful pages -
 
 # Setup
 ## [Setup Guide](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Setup)
