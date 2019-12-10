@@ -20,6 +20,9 @@ Common tasks for managing The Blue Alliance for iOS. This is mostly documentatio
 
 # Prep for New Season
 
+## [Updating Status Defaults](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Updating-Status-Defaults)
+A guide on how to update the locally-shipped `Status` defaults.
+
 ## [Adding an App Icon](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Adding-an-App-Icon)
 A step-by-step guide on how to add a new alternate icon.
 
