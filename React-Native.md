@@ -52,3 +52,11 @@ Code changes from the `the-blue-alliance-react` repo must be pulled in to the th
 $ git subtree add --prefix subtrees/the-blue-alliance-react https://github.com/the-blue-alliance/the-blue-alliance-react.git master --squash
 $ git subtree pull --prefix subtrees/the-blue-alliance-react https://github.com/the-blue-alliance/the-blue-alliance-react.git master --squash
 ```
+
+If there are merge conflicts, we'll want to use the code we're merging in
+
+```
+$ git checkout --theirs .
+$ git add .
+$ git commit
+```
