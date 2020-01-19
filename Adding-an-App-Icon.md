@@ -1,4 +1,6 @@
-The Blue Alliance for iOS ships with several app icons to commemorate FRC seasons. Adding a new icon for a new season takes a few steps
+The Blue Alliance for iOS ships with several app icons to commemorate FRC seasons. Adding a new icon for a new season takes a few steps -
+
+Example: [2020 App Icon PR](https://github.com/the-blue-alliance/the-blue-alliance-ios/pull/771)
 
 1. Create an app icon. Be sure to use the official images from [the-blue-alliance/logo](https://github.com/the-blue-alliance/the-blue-alliance-logo) repo. Make sure the icon looks good on a device (nothing is too small - use a tool like [Icon Strike by Flinto](https://www.flinto.com/strike)) and on the web, since these icons are generally used as profile pictures on social media as well.
       * [2019 App Icon](https://github.com/the-blue-alliance/the-blue-alliance-logo/commit/8cd3f7778543704113cbbc5cdcbe5da6c2d318c6)
