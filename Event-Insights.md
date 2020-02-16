@@ -1,5 +1,7 @@
 The Blue Alliance surfaces Event stats under `Event -> Stats -> EventStats`. The Blue Alliance for iOS usually mirrors what The Blue Alliance does [on web](https://github.com/phil-lopreiato/the-blue-alliance/tree/master/templates_jinja2/event_partials).
 
+Example: [2020 Event Insights PR](https://github.com/the-blue-alliance/the-blue-alliance-ios/pull/837)
+
 To support Event Insights for a new year -
 
 1) Create a new [`EventStatsConfigurator` subclass](https://github.com/the-blue-alliance/the-blue-alliance-ios/tree/master/the-blue-alliance-ios/View%20Elements/Events/Stats) for the given year.
