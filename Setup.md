@@ -25,8 +25,6 @@ $ xcode-select --install
 3. Install [Ruby](https://www.ruby-lang.org/en/) (if it's not already installed on your system) and [Bundler](https://bundler.io/)
 	* `brew install ruby`
 	* `gem install bundler`
-4. Install [Node/npm](https://nodejs.org/en/)
-	* `brew install node`
 
 ## Install Project Dependencies
 These should be done after you've cloned the project and navigated to the project directory
@@ -39,11 +37,9 @@ $ bundle exec fastlane install_deps
 ```
 
 ### Manually
-1. Install [React Native](https://facebook.github.io/react-native) dependencies
-	* `npm install --prefix subtrees/the-blue-alliance-react`
-2. Install Ruby dependencies
+1. Install Ruby dependencies
 	* `bundle install`
-3. Install [Cocoapods](http://guides.cocoapods.org/using/getting-started.html#getting-started) dependencies
+2. Install [Cocoapods](http://guides.cocoapods.org/using/getting-started.html#getting-started) dependencies
 	* `bundle exec pod install --repo-update`
 
 Setup TBA API
