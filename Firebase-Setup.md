@@ -1,6 +1,6 @@
 Setup Firebase
 ---
-1. Navigate to the [Firebase Console](https://console.firebase.google.com/u/0/)
+1. Navigate to the [Firebase Console](https://console.firebase.google.com/)
 2. Click `Add Project`
 3. Enter a project name to work with - preferably something namespace'd to yourself (ex: `zach-tba-dev`)
 4. After your project is done setting up, click your newly created project
