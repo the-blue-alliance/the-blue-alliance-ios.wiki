@@ -21,31 +21,3 @@ This step assumes you've completed all of the steps from the [Setup guide](https
 5. Overwrite the existing `GoogleService-Info.plist` is in the `the-blue-alliance-ios/the-blue-alliance-ios` folder with your newly downloaded `GoogleService-Info.plist`
 
 ![](https://i.imgur.com/FGi5jNA.png)
-
-Setup Cloud Storage
----
-The Blue Alliance for iOS uses Firebase’s [Cloud Storage](https://firebase.google.com/docs/storage/) feature to pull React Native bundles dynamically. If you're debugging the React Native downloader, you'll want to setup Cloud Storage to mirror a production setup. Otherwise, you're better off skipping this step and using a locally compiled React Native bundle for testing.
-
-1. Navigate to your Firebase project
-2. Click `Storage`, under `Develop` in the left hand toolbar
-3. Click `Get Started` on the Storage page
-4. Click through whatever steps needed to get popups to go away
-5. Click `Rules` along the top tab bar under the `Storage` title
-6. Setup the `react-native` path to be publicly-readable (confirm the `react-native/ios.zip` path is publicly-readable by using the Simulator in the `Rules` section)
-```
-service firebase.storage {
-  match /b/{bucket}/o {
-    match /react-native/{allPaths=**} {
-      allow read;
-    }
-  }
-}
-```
-7. Click `Publish` to save your new rules
-
-At this point, we need to create our file hierarchy and upload a React Native bundle to be downloaded. Before moving on, make sure to [build and compress a React Native bundle](https://github.com/the-blue-alliance/the-blue-alliance-react#building).
-
-1. Click `Files` to go back to the file manager
-2. Click the `Create Folder` button, name the new folder `react-native`, click `Add Folder`
-3. Click the `react-native` folder
-4. Click `Upload file` and upload your compressed React Native bundle (must be named `ios.zip`)
