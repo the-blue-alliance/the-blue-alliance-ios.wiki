@@ -37,7 +37,7 @@ $ bundle exec pod update {dependency_name}
 
 ## Symbolicate Crash Logs
 
-All dSYM files are automatically downloaded from App Store Connect and uploaded to Firebase daily [via CI](https://github.com/the-blue-alliance/the-blue-alliance-ios/blob/c7b4f59880901564f265484028c9a2639f0256a7/.travis.yml#L36). However, if something goes wrong, symbol files can be uploaded to Firebase manually.
+All dSYM files are automatically downloaded from App Store Connect and uploaded to Firebase daily [via CI](https://github.com/the-blue-alliance/the-blue-alliance-ios/blob/c7b4f59880901564f265484028c9a2639f0256a7/.travis.yml#L36). However, if something goes wrong, symbol files can be uploaded to Firebase manually. The source of truth for this is [Firebase's documentation](https://firebase.google.com/docs/crashlytics/get-deobfuscated-reports), but this attempts to provide abbreviated steps.
 
 ### Find dSYM Bundle
 
