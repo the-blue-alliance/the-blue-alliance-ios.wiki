@@ -29,35 +29,11 @@ After generating a new push cert, upload the generated `.p12` file to Firebase.
 
 ![](https://i.imgur.com/Am6MAZk.png)
 
-## Update React Native Code
-See the [Update React Native Code section of the React Native page](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/React-Native#updating-react-native-code)
-
-## Updating a Dependency
-As a note - GitHub's vulnerability alerts are usually a little misleading for this repo. We pull in a handful of node dependencies for React Native via npm, which generally get used on the web. These sort of vulnerable dependencies can be dangerous when running on the web, but are very rarely dangerous when running in a compiled iOS app.
-
-Be careful to only update the necessary dependency - updating all of the dependencies for the project could have unintended consequences.
-
-### Cocoapods Dependency
+## Updating a Cocoapods Dependency
 
 ```
 $ bundle exec pod update {dependency_name}
 ```
-
-### node/npm Dependency for React Native
-Make sure you run these commands in the `subtrees/the-blue-alliance-react` directory
-
-```
-$ npm update --save {dependency_name}
-```
-
-Or, to just fix vulnerable dependencies
-
-```
-$ npm audit
-$ npm audit fix
-```
-
-Afterwards, make sure to push these changes to the `the-blue-alliance-react` repo, as described in the [Pushing Code Changes section of the React Native page](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/React-Native#pushing-code-changes)
 
 ## Symbolicate Crash Logs
 
@@ -76,5 +52,5 @@ You can upload dSYM files by going to the Firebase project, clicking the `Crashl
 The web interface can be buggy sometimes and fail. Uploading via the command line is a more reliable way of uploading dSYM files. The details of this will be better kept up-to-date [by Firebase](https://firebase.google.com/docs/crashlytics/get-deobfuscated-reports), but for now, here's what you run in the project's root
 
 ```
-$ Pods/Fabric/upload-symbols -gsp the-blue-alliance-ios/GoogleService-Info.plist -p ios {path_to_dsym.zip}
+$ Pods/FirebaseCrashlytics/upload-symbols -gsp the-blue-alliance-ios/GoogleService-Info.plist -p ios {path_to_dsym.zip}
 ```
