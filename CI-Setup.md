@@ -6,7 +6,7 @@ In the `Settings/Secrets` tab, set the following secrets -
 
 `FASTLANE_USERNAME`/`FASTLANE_PASSWORD`/`MATCH_PASSWORD`: Follow the steps in the fastlane [Continuous Integration](https://docs.fastlane.tools/best-practices/continuous-integration/) documentation for details on setting these secrets. 
 
-`MATCH_GIT_REPO`: The git repo where the match keys are kept. This format should be `https://{github_personal_access_token}@github.com/{org/user}/{repo}.git`. The easiest way to authenticate the git url for cloning is by using a [GitHub personal access token](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token).
+`MATCH_GIT_REPO`: The git repo where the match keys are kept. In our case, this format should be `https://{github_personal_access_token}@github.com/{org/user}/{repo}.git`. The easiest way to authenticate the git url for cloning is by using a [GitHub personal access token](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/creating-a-personal-access-token).
 
 `TBA_API_KEY`: The TBA API key to use for production (TestFlight and App Store) builds.
 
