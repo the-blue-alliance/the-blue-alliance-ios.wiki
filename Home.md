@@ -28,5 +28,13 @@ A guide on how to support Event Insights (`/event/{event_key}/insights`) for a n
 ## [Adding an App Icon](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/Adding-an-App-Icon)
 A step-by-step guide on how to add a new alternate icon.
 
+# Recovery/Reproduction
+
+Notes on reproducing the setup for this repo. Mostly for maintainers if something were to break and something needs to be re-setup. Shouldn't be necessary for most contributors.
+
+## [CI Setup](https://github.com/the-blue-alliance/the-blue-alliance-ios/wiki/CI-Setup)
+
+Instructions for how to replicate the GitHub Actions setup.
+
 # App Architecture
 (coming soon)
