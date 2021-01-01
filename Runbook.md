@@ -1,3 +1,17 @@
+## Updating Dependencies
+
+### Cocoapods
+
+```console
+$ bundle exec pod update
+```
+
+### Ruby Gems
+
+```
+$ bundle update
+```
+
 ## Generate Distribution Certificate
 Distribution certificates are only valid for a year at a time and must be re-generated. You must delete the old, expired certificate before generating a new certificate. Note: You must have access to the Apple Developer account and the certificates repo in order to generate new certs.
 
