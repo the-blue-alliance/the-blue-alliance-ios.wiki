@@ -2,14 +2,30 @@
 
 ### Cocoapods
 
-```console
+To update all dependencies
+
+```
 $ bundle exec pod update
+```
+
+To update a single dependency
+
+```
+$ bundle exec pod update {pod_name}
 ```
 
 ### Ruby Gems
 
+To update all dependencies
+
 ```
 $ bundle update
+```
+
+To update a single dependency
+
+```
+$ bundle update {gem_name}
 ```
 
 ## Generate Distribution Certificate
@@ -30,8 +46,8 @@ $ cd the-blue-alliance-ios
 $ bundle exec fastlane match
 ```
 
-## Generate Push Certificate
-Push certificates are only valid for just over a year at a time and must be re-generated. Note: You must have access to the Apple Developer account in order to generate new certs.
+## Generate APNs Authentication Key
+We do not use APNs certificates, as they are only valid for a year at a time and need to be regenerated. Instead we use a long-lived APNs authentication key which does not expire. Under normal circumstances, this key should not have to be regenerated or reconfigured. However, if 
 
 ```
 $ bundle exec fastlane pem --p12_password {some_new_password}
