@@ -47,23 +47,9 @@ $ bundle exec fastlane match
 ```
 
 ## Generate APNs Authentication Key
-We do not use APNs certificates, as they are only valid for a year at a time and need to be regenerated. Instead we use a long-lived APNs authentication key which does not expire. Under normal circumstances, this key should not have to be regenerated or reconfigured. However, if 
+We do not use APNs certificates, as they are only valid for a year at a time and need to be regenerated. Instead we use a long-lived APNs authentication key which does not expire. Under normal circumstances, this key should not have to be regenerated or reconfigured.
 
-```
-$ bundle exec fastlane pem --p12_password {some_new_password}
-```
-
-New push certs will not be generated if the existing push certs are still valid for the next 30+ days. You can override this functionality by passing pem a `--force` flag.
-
-After generating a new push cert, upload the generated `.p12` file to Firebase.
-
-![](https://i.imgur.com/Am6MAZk.png)
-
-## Updating a Cocoapods Dependency
-
-```
-$ bundle exec pod update {dependency_name}
-```
+If an APNs key needs to be reconfigured, follow the steps in [Firebase's Configuring APNs with FCM](https://firebase.google.com/docs/cloud-messaging/ios/certs) guide.
 
 ## Symbolicate Crash Logs
 
