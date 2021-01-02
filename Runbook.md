@@ -36,8 +36,8 @@ The required OS version is generally kept as close to the most recent major rele
 
 ### Xcode
 
-![](https://imgur.com/a/f3wgouy)
-![](https://imgur.com/a/1HpZQeY)
+![](https://i.imgur.com/VuMuLat.png)
+![](https://i.imgur.com/LeLydZb.png)
 
 ### `Podfile`
 
