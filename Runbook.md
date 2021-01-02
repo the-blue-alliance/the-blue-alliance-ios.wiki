@@ -28,6 +28,34 @@ To update a single dependency
 $ bundle update {gem_name}
 ```
 
+## Updating OS Versions
+
+In order to update the required OS version, change the [Xcode deployment target](https://developer.apple.com/library/archive/documentation/ToolsLanguages/Conceptual/Xcode_Overview/WorkingwithTargets.html) for the project and all targets in Xcode, the [`Podfile` `platform :ios`](https://guides.cocoapods.org/syntax/podfile.html#platform) version, and all of the [`*.podspec` `ios.deployment_target`](https://guides.cocoapods.org/syntax/podspec.html#deployment_target) versions. These versions should all match.
+
+The required OS version is generally kept as close to the most recent major release as possible. Supporting old OS versions comes with overhead around gating newer-OS-specific code, testing across multiple versions, etc. In order to keep the overhead of working on and maintaining this open source project as low as possible, The Blue Alliance for iOS generally only supports most recent major OS version.
+
+### Xcode
+
+![](https://imgur.com/a/f3wgouy)
+![](https://imgur.com/a/1HpZQeY)
+
+### `Podfile`
+
+```
+platform :ios, '{new_version}'
+...
+```
+
+### `*.podspec`
+
+```
+Pod::Spec.new do |s|
+  ...
+  s.ios.deployment_target = '{new_version}'
+  ...
+end
+```
+
 ## Generate Distribution Certificate
 Distribution certificates are only valid for a year at a time and must be re-generated. You must delete the old, expired certificate before generating a new certificate. Note: You must have access to the Apple Developer account and the certificates repo in order to generate new certs.
 
