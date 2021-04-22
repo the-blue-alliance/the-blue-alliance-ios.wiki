@@ -1,4 +1,4 @@
-To develop for The Blue Alliance for iOS, you will need a machine running macOS.
+To develop for The Blue Alliance for iOS, you will need a machine running macOS with [Xcode](https://developer.apple.com/xcode/) installed.
 
 ## Install Build Tool Dependencies
 The commands below suggest [Homebrew](https://brew.sh/) to install the dependencies.
