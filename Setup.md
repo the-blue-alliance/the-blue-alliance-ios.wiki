@@ -3,27 +3,13 @@ To develop for The Blue Alliance for iOS, you will need a machine running macOS.
 ## Install Build Tool Dependencies
 The commands below suggest [Homebrew](https://brew.sh/) to install the dependencies.
 
-### Automatically
-All build tool dependencies can be installed automatically - this includes Xcode, from the Mac App Store.
-
-```
-$ brew bundle
-```
-
-Afterwards, you will need to manually install the Xcode Command Line Tools
-
-```
-$ xcode-select --install
-```
-
-### Manually
 1. Install [Xcode](https://developer.apple.com/xcode/)
 	* The Blue Alliance for iOS is written in Swift 5.3, which comes with Xcode 12+
 2. Install the Xcode command line tools
 	* `xcode-select --install`
 	* Or, open Xcode, go to Preferences -> Locations -> Command Line Tools, and select your version of Xcode
-3. Install [Ruby](https://www.ruby-lang.org/en/) (if it's not already installed on your system) and [Bundler](https://bundler.io/)
-	* `brew install ruby`
+3. Install [Ruby 2.7.3](https://www.ruby-lang.org/en/downloads/) (if it's not already installed on your system) and [Bundler](https://bundler.io/)
+	* `brew install ruby@2.7`
 	* `gem install bundler`
 
 ## Install Project Dependencies
