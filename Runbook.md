@@ -1,18 +1,12 @@
 ## Updating Dependencies
 
-### Cocoapods
+### SPM
 
-To update all dependencies
+Updating a dependency via SPM should be handled via Xcode.
 
-```
-$ bundle exec pod update
-```
+File -> Swift Packages -> Update to Latest Package Versions
 
-To update a single dependency
-
-```
-$ bundle exec pod update {pod_name}
-```
+The version numbers might need to be bumped in Project -> Package Dependencies
 
 ### Ruby Gems
 
