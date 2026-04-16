@@ -33,23 +33,6 @@ The required OS version is generally kept as close to the most recent major rele
 ![](https://i.imgur.com/VuMuLat.png)
 ![](https://i.imgur.com/LeLydZb.png)
 
-### `Podfile`
-
-```
-platform :ios, '{new_version}'
-...
-```
-
-### `*.podspec`
-
-```
-Pod::Spec.new do |s|
-  ...
-  s.ios.deployment_target = '{new_version}'
-  ...
-end
-```
-
 ## Generate Distribution Certificate
 Distribution certificates are only valid for a year at a time and must be re-generated. You must delete the old, expired certificate before generating a new certificate. Note: You must have access to the Apple Developer account and the certificates repo in order to generate new certs.
 
