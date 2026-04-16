@@ -42,7 +42,10 @@ $ cd tba-ios-certificates
 $ bundle install
 $ bundle exec fastlane match nuke distribution
 $ bundle exec fastlane match
+$ git pull
 ```
+
+Make sure to do a `git pull` at the end to get the certs and keys on your machine.
 
 Machines or users looking to pull new distribution certs can do so via match from TBA for iOS. This is only necessary if you're going to ship an update to the App Store from your local machine, which isn't advised. CI handles this for us automatically.
 
